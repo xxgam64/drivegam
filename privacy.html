@@ -17,8 +17,8 @@ a{color:#4FD1B8}
 <body>
 <main>
 <h1>Kebijakan Privasi DriveGAM</h1>
-<p>Terakhir diperbarui: 15 Desember 2026.</p>
-<p>DriveGAM adalah aplikasi untuk pemiliknya dan pengguna yang diundang, untuk melihat kuota, mencari file, dan mengupload file ke beberapa akun Google Drive milik pengguna yang sama. Aplikasi ini tidak dibuka untuk publik. Hanya email yang ada di daftar izin pemilik aplikasi yang bisa masuk.</p>
+<p>Terakhir diperbarui: 16 Desember 2026.</p>
+<p>DriveGAM adalah aplikasi untuk pemiliknya dan pengguna yang diundang, untuk melihat kuota, mencari file, dan mengupload file ke beberapa akun Google Drive milik pengguna yang sama, serta arsip file pribadi di akun Telegram pengguna sendiri bila pengguna memilih menghubungkannya. Aplikasi ini tidak dibuka untuk publik. Hanya email yang ada di daftar izin pemilik aplikasi yang bisa masuk.</p>
 
 <h2>Data yang diakses</h2>
 <p>Dengan izin pengguna lewat Google OAuth, DriveGAM mengakses:</p>
@@ -29,10 +29,14 @@ a{color:#4FD1B8}
 <li>Isi file hanya saat pengguna mengunduh file itu lewat aplikasi, atau mengupload file baru.</li>
 </ul>
 
+<h2>Arsip Telegram (opsional)</h2>
+<p>Pengguna yang diundang dapat memilih menghubungkan akun Telegram miliknya sendiri sebagai arsip file pribadi. Untuk itu pengguna membuat API ID dan API hash Telegram miliknya sendiri di my.telegram.org dan memasukkannya langsung di browser-nya. Koneksi Telegram berjalan di browser pengguna: api_hash, kode login, kata sandi, dan sesi Telegram tidak pernah dikirim ke atau disimpan di server DriveGAM. Sesi Telegram disimpan terenkripsi passphrase di browser pengguna. File arsip tersimpan di channel privat milik pengguna di Telegram, dan byte file mengalir langsung antara browser pengguna dan Telegram. Server DriveGAM hanya menyimpan metadata indeks arsip, seperti nama file, ukuran, tipe, tanggal, dan nomor pesan, agar file bisa dicari. Admin DriveGAM tidak dapat mengakses arsip Telegram pengguna.</p>
+
 <h2>Data yang disimpan</h2>
 <ul>
 <li>Metadata file dan informasi kuota, disimpan di database aplikasi.</li>
 <li>Token akses Google disimpan terenkripsi. Isi file pengguna tidak disimpan di server aplikasi.</li>
+<li>Untuk Arsip Telegram, hanya metadata indeks file yang disimpan di database aplikasi, tanpa sesi dan tanpa api_hash.</li>
 </ul>
 
 <h2>Penggunaan data</h2>
@@ -40,7 +44,7 @@ a{color:#4FD1B8}
 <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh DriveGAM mematuhi Google API Services User Data Policy, termasuk persyaratan Limited Use.</p>
 
 <h2>Menghapus akses</h2>
-<p>Pengguna bisa memutuskan akun kapan saja dari halaman Akun di DriveGAM. Memutuskan akun mencabut token di Google dan menghapus token serta indeks akun itu dari aplikasi. Pengguna juga bisa menghapus akun DriveGAM-nya sendiri dari halaman yang sama; semua token dicabut dan seluruh datanya di aplikasi dihapus. File di Google Drive tidak dihapus. Akses juga bisa dicabut langsung dari halaman koneksi pihak ketiga di akun Google pengguna.</p>
+<p>Pengguna bisa memutuskan akun kapan saja dari halaman Akun di DriveGAM. Memutuskan akun mencabut token di Google dan menghapus token serta indeks akun itu dari aplikasi. Pengguna juga bisa menghapus akun DriveGAM-nya sendiri dari halaman yang sama; semua token dicabut dan seluruh datanya di aplikasi dihapus, termasuk metadata indeks Arsip Telegram. File di Google Drive dan di channel Telegram pengguna tidak dihapus. Akses juga bisa dicabut langsung dari halaman koneksi pihak ketiga di akun Google pengguna.</p>
 
 <h2>Kontak</h2>
 <p>Pertanyaan soal privasi: <a href="mailto:magastoremail@gmail.com">magastoremail@gmail.com</a></p>
